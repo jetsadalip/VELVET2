@@ -152,8 +152,7 @@ function initOrderPage() {
       note: document.getElementById('note').value.trim()
     };
 
-    fetch('https://script.google.com/macros/s/AKfycbzfybbVmL6ChjCkicIhK-yjFjeXvVrrWuwrsKoXe3ZYlSB4JH36yph4Ri_LypHSfgbZ/exec
-', {
+    fetch('https://script.google.com/macros/s/AKfycbzfybbVmL6ChjCkicIhK-yjFjeXvVrrWuwrsKoXe3ZYlSB4JH36yph4Ri_LypHSfgbZ/exec', {
       method: 'POST',
       body: JSON.stringify(payload)
     })
