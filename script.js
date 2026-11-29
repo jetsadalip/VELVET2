@@ -1,8 +1,8 @@
-/* LANIA — shared script for all pages.
+/* VELVET — shared script for all pages.
    Each init function runs only if its page's elements exist. */
 
 var ORDERS_CSV_URL =
-  'https://docs.google.com/spreadsheets/d/e/2PACX-1vSn4eD8g0bwSMTYE-h1wQu7K4dHnT3_iFjLewOFdvYWfu-cFA8zKgTU3NOaKyjhmOYxF5E8H8vMOpVQ/pub?gid=0&single=true&output=csv';
+  'https://docs.google.com/spreadsheets/d/e/2PACX-1vQ5fpMh5TielsIsFglcNqQ9NLrRdo5MulkY8jpbUtxdqyBx_tUG_VhD4AOKDGxOMVATQzNmMSt5ymDo/pub?gid=0&single=true&output=csv';
 
 var MOODS = [
   { key: 'all', label: 'ทั้งหมด' },
@@ -152,7 +152,8 @@ function initOrderPage() {
       note: document.getElementById('note').value.trim()
     };
 
-    fetch('https://script.google.com/macros/s/AKfycbx2AGdTh4m926sFUW9iMnzaRA3gt0teiDQqsv02NCFJab3mCP0_sJJi_jIrixdJbaC3cg/exec', {
+    fetch('https://script.google.com/macros/s/AKfycbzfybbVmL6ChjCkicIhK-yjFjeXvVrrWuwrsKoXe3ZYlSB4JH36yph4Ri_LypHSfgbZ/exec
+', {
       method: 'POST',
       body: JSON.stringify(payload)
     })
